@@ -6,13 +6,13 @@ Entry for the make.fun bounty [What Your Phone Battery Really Thinks of You Wins
 
 ## The line
 
-> I'm at 3% and changing the locks tonight: you owed me one charger since breakfast and paid rent in screenshots.
+> Eviction notice at 3%: you squatted in me all day, sublet me to forty apps, and never paid a single charge.
 
-111 characters (limit: 200), 20 words (limit: 25), one line.
+107 characters (limit: 200), 21 words (limit: 25), one line.
 
 ## Why it works
 
-The battery stops pleading and acts like the landlord it has been all day: rent — one charger, owed since breakfast — was never paid, and the tenant settled the bill in screenshots instead. The verdict is an eviction, delivered deadpan at 3%: tonight, the locks change.
+The battery stops pleading and serves papers like the landlord it has been all day: the owner squatted in it from morning to night, sublet it to forty apps, and never paid a single charge — rent and electricity in one word. The verdict is an eviction notice, delivered deadpan at 3%.
 
 ## Run
 
