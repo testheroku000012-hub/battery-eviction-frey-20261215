@@ -9,8 +9,8 @@ charge delivering a verdict on its owner's choices. Standard library only.
 import os
 
 LINE = (
-    "I'm at 3% and changing the locks tonight: you owed me one charger "
-    "since breakfast and paid rent in screenshots."
+    "Eviction notice at 3%: you squatted in me all day, sublet me to "
+    "forty apps, and never paid a single charge."
 )
 
 MAX_WORDS = 25
